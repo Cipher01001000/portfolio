@@ -1,0 +1,44 @@
+:root {
+  --cream: #F6DEB2;
+  --gray: #595758;
+  --dark: #05131E;
+  --blue: #379ABA;
+  --light: #D4E5EF;
+}
+
+/* TEXT COLORS */
+.text-cream { color: var(--cream); }
+.text-gray { color: var(--gray); }
+.text-dark { color: var(--dark); }
+.text-blue { color: var(--blue); }
+.text-light { color: var(--light); }
+
+/* BACKGROUND COLORS */
+.bg-cream { background-color: var(--cream); }
+.bg-gray { background-color: var(--gray); }
+.bg-dark { background-color: var(--dark); }
+.bg-blue { background-color: var(--blue); }
+.bg-light { background-color: var(--light); }
+
+/* BORDER COLORS (optional but useful) */
+.border-cream { border-color: var(--cream); }
+.border-gray { border-color: var(--gray); }
+.border-dark { border-color: var(--dark); }
+.border-blue { border-color: var(--blue); }
+.border-light { border-color: var(--light); }
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+h1, h2, p {
+  font-family: 'Roboto', sans-serif;
+}
+
+.animation {
+  letter-spacing: 0.06em;
+}
+
+.letter {
+  display: inline-block;
+}
