@@ -1,75 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio</title>
+
     <link rel="stylesheet" href="../css/index.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body class="bg-white">
-    <nav class="bg-white h-12">
-        <ul class="flex p-4 gap-10 ml-5">
+
+<body class="bg-white font-['Roboto'] overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <nav class="w-full border-b border-gray-200">
+        <div class="flex items-center justify-between px-6 py-4">
+
+            <!-- Logo -->
             <a href="/public/html/index.html">
-                <i class="fa-solid fa-cat fa-2x"></i>
+                <i class="fa-solid fa-cat text-3xl"></i>
             </a>
-            <li>
-                <a href="/public/html/about-me.html"
-                    class="relative inline-block text-lg p-2
+
+            <!-- Navigation -->
+            <ul class="flex gap-4 sm:gap-8 text-sm sm:text-base md:text-lg">
+
+                <li>
+                    <a href="/public/html/about-me.html"
+                        class="relative inline-block p-2
                         after:content-[''] after:absolute after:left-1/2 after:bottom-0
                         after:h-[1px] after:w-0 after:bg-black
                         after:transition-all after:duration-300
                         after:-translate-x-1/2
-                        hover:after:w-full">ABOUT ME
-                </a>
-            </li>
-            <li>
-                <a href="/public/html/projects.html"
-                    class="relative inline-block text-lg p-2
+                        hover:after:w-full">
+                        ABOUT
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/public/html/projects.html"
+                        class="relative inline-block p-2
                         after:content-[''] after:absolute after:left-1/2 after:bottom-0
                         after:h-[1px] after:w-0 after:bg-black
                         after:transition-all after:duration-300
                         after:-translate-x-1/2
-                        hover:after:w-full">PROJECTS
-                </a>
-            </li>
-            <li>
-                <a href="/public/html/skills.html"
-                    class="relative inline-block text-lg p-2
+                        hover:after:w-full">
+                        PROJECTS
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/public/html/skills.html"
+                        class="relative inline-block p-2
                         after:content-[''] after:absolute after:left-1/2 after:bottom-0
                         after:h-[1px] after:w-0 after:bg-black
                         after:transition-all after:duration-300
                         after:-translate-x-1/2
-                        hover:after:w-full">SKILLS
-                </a>
-            </li>
-            <li>
-                <a href="/public/html/contacts.html"
-                    class="relative inline-block text-lg p-2
+                        hover:after:w-full">
+                        SKILLS
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/public/html/contact.html"
+                        class="relative inline-block p-2
                         after:content-[''] after:absolute after:left-1/2 after:bottom-0
                         after:h-[1px] after:w-0 after:bg-black
                         after:transition-all after:duration-300
                         after:-translate-x-1/2
-                    hover:after:w-full">CONTACT
-                </a>
-            </li>
-        </ul>
+                        hover:after:w-full">
+                        CONTACT
+                    </a>
+                </li>
+
+            </ul>
+        </div>
     </nav>
-    
-    <div class="m-32 flex flex-col">
-        <h2 class="text-8xl">GREETINGS!</h2>
-        <h2 class="text-2xl ml-5">I'm Herald a Web Developer</h2>
-    </div>
-    
-    <div class="hidden large grid centered square-grid ml-32 mt-32">
-        <h2 class="animation text-4xl">HELLO WORLD</h2>
+
+    <!-- HERO SECTION -->
+    <section
+        class="flex flex-col justify-center min-h-[80vh] px-6 sm:px-10 md:px-20 lg:px-32">
+
+        <div class="flex gap-4 items-start">
+
+            <!-- Left Line -->
+            <div class="w-2 bg-blue-500 min-h-[180px] sm:min-h-[220px]"></div>
+
+            <!-- Text -->
+            <div class="flex flex-col">
+
+                <h1
+                    class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold leading-tight">
+                    GREETINGS!
+                </h1>
+
+                <hr class="border-black mt-2">
+
+                <!-- Typing Box -->
+                <div
+                    class="flex items-center bg-gray-800 mt-6 px-4 py-3 w-fit rounded-sm">
+
+                    <h2
+                        class="text-sm sm:text-lg md:text-2xl text-white whitespace-nowrap">
+                        I'm Herald, a Web Developer.
+                    </h2>
+
+                    <div
+                        class="bg-white w-[2px] h-6 animate-blink">
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- OPTIONAL GRID -->
+    <div
+        class="hidden lg:grid place-items-center mt-20">
+        <h2 class="animation text-4xl">
+            HELLO WORLD
+        </h2>
     </div>
 
+    <!-- Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
     <script src="../js/index.js"></script>
+
 </body>
+
 </html>
